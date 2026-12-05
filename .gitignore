@@ -1,0 +1,30 @@
+# BOARDWISE standalone edition
+#
+# Secrets are never committed. The Google AI Studio key and the endpoint access
+# token live only in the deployed Worker (set with `wrangler secret put`) or in
+# a local `.dev.vars` file used by `wrangler dev`.
+#
+# Git applies these patterns at every depth, so this file also protects the
+# copies inside `backend/`.
+
+# Local secret files: copy `backend/.dev.vars.example` to `backend/.dev.vars`.
+.dev.vars
+.dev.vars.local
+!.dev.vars.example
+
+# Environment files: this edition needs none, so a real one is ignored in case
+# one is ever added. The example stays tracked.
+.env
+.env.local
+.env.*.local
+!.env.example
+
+# Cloudflare Workers local development cache
+.wrangler/
+
+# Node packages, needed only for the developer tests in `tests/`
+node_modules/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db

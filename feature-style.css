@@ -1,0 +1,323 @@
+/* Extensions inherit the original BOARDWISE design tokens. */
+.sidebar {
+  overflow-y: auto;
+}
+.sidebar nav {
+  gap: 3px;
+}
+.workspace-tag {
+  margin-bottom: 22px;
+}
+.sidebar-bottom {
+  padding-top: 22px;
+}
+.sidebar-bottom .focus-note {
+  display: none;
+}
+.study-tools-band {
+  margin-bottom: 28px;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 20px;
+}
+.tool-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.tool-links .btn {
+  font-size: 11px;
+}
+.feature-band {
+  margin-top: 28px;
+  padding: 24px 0;
+  border-top: 1px solid var(--border);
+}
+.feature-band > h2 {
+  margin-bottom: 20px;
+}
+.feature-list {
+  border-top: 1px solid var(--border);
+}
+.feature-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 22px 0;
+  border-bottom: 1px solid var(--border);
+}
+.feature-row-main {
+  min-width: 0;
+  flex: 1;
+}
+.feature-row h3 {
+  margin: 6px 0;
+  overflow-wrap: anywhere;
+}
+.feature-row p {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.7;
+}
+.feature-row .field {
+  margin: 0;
+  min-width: 150px;
+}
+.heatmap-scroll {
+  overflow-x: auto;
+  padding: 8px 0 14px;
+}
+.heatmap-grid {
+  display: grid;
+  grid-template-rows: repeat(7, 13px);
+  grid-auto-flow: column;
+  grid-auto-columns: 13px;
+  gap: 4px;
+  width: max-content;
+}
+.heatmap-months {
+  display: flex;
+  justify-content: space-between;
+  width: 900px;
+  margin-bottom: 12px;
+  font-size: 11px;
+  color: var(--muted-foreground);
+}
+.heat-cell {
+  display: block;
+  width: 13px;
+  height: 13px;
+  padding: 0;
+  border: 0;
+  border-radius: 3px;
+  background: var(--muted);
+}
+.heat-cell.level-1 {
+  background: color-mix(in oklch, var(--mint) 25%, var(--muted));
+}
+.heat-cell.level-2 {
+  background: color-mix(in oklch, var(--mint) 50%, var(--muted));
+}
+.heat-cell.level-3 {
+  background: color-mix(in oklch, var(--mint) 75%, var(--muted));
+}
+.heat-cell.level-4 {
+  background: var(--mint);
+}
+.heat-cell:hover,
+.heat-cell.selected,
+.heat-cell:focus-visible {
+  outline: 2px solid var(--foreground);
+  outline-offset: 1px;
+}
+.heatmap-footer,
+.heat-legend {
+  display: flex;
+  gap: 7px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.heatmap-footer p {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+.review-outcomes {
+  display: flex;
+  gap: 10px;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.intelligence-summary {
+  border-top: 1px solid var(--border);
+  padding-top: 24px;
+}
+.recommendation {
+  margin-top: 16px;
+  padding-left: 14px;
+  border-left: 2px solid var(--amber);
+}
+.recommendation p {
+  color: var(--muted-foreground);
+  font-size: 12px;
+  line-height: 1.8;
+  margin-top: 5px;
+}
+.performance-row {
+  display: grid;
+  grid-template-columns: minmax(110px, 1fr) repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+}
+.performance-row small {
+  display: block;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+.focus-stage {
+  width: min(100%, 560px);
+  margin: 36px auto 60px;
+  text-align: center;
+}
+.focus-stage form {
+  text-align: left;
+}
+.focus-stage .focus-presets {
+  display: flex;
+  margin-bottom: 24px;
+}
+.focus-stage > h2 {
+  margin-top: 24px;
+  overflow-wrap: anywhere;
+}
+.focus-countdown {
+  font-size: 88px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 500;
+  line-height: 1.3;
+  margin: 30px 0;
+}
+.focus-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 28px;
+}
+.focus-stage progress {
+  height: 5px;
+}
+body.immersive.focus-page .sidebar,
+body.immersive.focus-page .topbar,
+body.immersive.focus-page footer,
+body.immersive.focus-page .feature-band {
+  display: none;
+}
+body.immersive.focus-page .app-main {
+  margin-left: 0;
+}
+body.immersive.focus-page main {
+  max-width: 1000px;
+  margin: auto;
+  min-height: 100vh;
+}
+.vault-filters {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 16px;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.vault-filters .field {
+  margin-bottom: 0;
+}
+.vault-filters > .btn {
+  align-self: end;
+}
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+.formula-entry {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 22px;
+  background: var(--card);
+  min-width: 0;
+}
+.formula-entry .section-title {
+  margin-bottom: 12px;
+  gap: 10px;
+}
+.formula-entry h3 {
+  margin-bottom: 20px;
+  overflow-wrap: anywhere;
+}
+.formula-content {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 1.9;
+  min-height: 72px;
+  margin-bottom: 18px;
+}
+.formula-content.math-content {
+  overflow-x: auto;
+  white-space: normal;
+  font-size: 18px;
+  color: var(--blue);
+}
+.formula-entry [aria-pressed="true"] {
+  color: var(--amber);
+}
+.quick-revision {
+  width: min(100%, 720px);
+  margin: 36px auto;
+}
+.formula-entry.unframed {
+  background: transparent;
+  border: 0;
+  padding: 28px 0;
+}
+.quick-revision > .badge {
+  display: block;
+  width: max-content;
+  margin: auto;
+}
+.quick-revision .formula-content {
+  min-height: 150px;
+  display: grid;
+  align-items: center;
+}
+@media (max-width: 1100px) {
+  .vault-filters {
+    grid-template-columns: 1fr 1fr;
+  }
+  .performance-row {
+    gap: 12px;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .feature-row {
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .feature-row .inline-actions {
+    flex-wrap: wrap;
+  }
+  .feature-row-main {
+    flex-basis: 100%;
+  }
+  .vault-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .focus-countdown {
+    font-size: 64px;
+  }
+  .vault-filters {
+    gap: 12px;
+  }
+  .performance-row {
+    grid-template-columns: 1fr;
+  }
+  .heatmap-footer {
+    gap: 16px;
+  }
+  .focus-stage {
+    margin-top: 24px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .focus-stage * {
+    transition: none;
+    animation: none;
+  }
+}
+
+main:focus {
+  outline: none;
+}

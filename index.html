@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Overview · BOARDWISE</title>
+    <meta
+      name="description"
+      content="Your BOARDWISE exam countdowns, chapter progress and adaptive preparation schedule."
+    />
+    <meta property="og:title" content="Overview · BOARDWISE" />
+    <meta
+      property="og:description"
+      content="Your BOARDWISE exam countdowns, chapter progress and adaptive preparation schedule."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="feature-style.css" />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="icon" href="favicon.ico" />
+    <script defer src="vendor/lucide.min.js"></script>
+    <script defer src="model.js"></script>
+    <script defer src="features.js"></script>
+    <script defer src="ai.js"></script>
+    <script defer src="feature-ui.js"></script>
+    <link rel="stylesheet" href="vendor/katex/katex.min.css" />
+    <script defer src="vendor/katex/katex.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <a class="brand" href="#overview"
+          ><span class="brand-mark"><i data-lucide="graduation-cap"></i></span
+          >BOARDWISE<span class="brand-dot">.</span></a
+        >
+        <div class="workspace-tag">YOUR EXAM COMMAND CENTRE</div>
+        <div class="sidebar-label">WORKSPACE</div>
+        <nav id="navigation" aria-label="Workspace"></nav>
+        <div class="sidebar-bottom">
+          <div class="focus-note">
+            <i data-lucide="sparkles"></i
+            ><strong>A little progress. Every day.</strong>
+            <p>Your future self will thank you.</p>
+          </div>
+          <div class="profile-mini" id="profile-mini"></div>
+        </div>
+      </aside>
+      <div id="scrim" class="mobile-scrim hidden"></div>
+      <div class="app-main">
+        <header class="topbar">
+          <div class="breadcrumb">
+            <button
+              class="btn ghost icon mobile-menu"
+              data-action="menu"
+              aria-label="Open navigation"
+            >
+              <i data-lucide="menu"></i></button
+            ><span>Workspace</span><i data-lucide="chevron-right"></i
+            ><strong id="breadcrumb">Overview</strong>
+          </div>
+          <div class="topbar-right" id="topbar-right"></div>
+        </header>
+        <main id="main" tabindex="-1"></main>
+        <footer>
+          <span>BOARDWISE · Your Board Exams. Your Timeline. Your Plan.</span
+          ><span id="storage-state"
+            ><span class="status-dot"></span> Saved on this device</span
+          >
+        </footer>
+      </div>
+    </div>
+    <dialog id="dialog" role="dialog" aria-labelledby="dialog-title">
+      <div id="dialog-body"></div>
+    </dialog>
+    <div id="toast" class="toast hidden" role="status"></div>
+    <input
+      type="file"
+      id="backup-file"
+      class="hidden"
+      accept=".json,application/json"
+    />
+    <noscript
+      >BOARDWISE needs JavaScript enabled to load your saved
+      workspace.</noscript
+    >
+  </body>
+</html>
